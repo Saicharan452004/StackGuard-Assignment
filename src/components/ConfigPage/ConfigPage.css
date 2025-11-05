@@ -1,0 +1,61 @@
+.config-center{
+  min-height:100vh; display:flex; align-items:center; justify-content:center; padding:24px;
+}
+.config-card{
+  width:100%; max-width:760px; background:var(--card); border-radius:var(--radius);
+  box-shadow:0 6px 18px rgba(16,24,40,0.06); padding:24px;
+}
+.config-title{
+  margin:0 0 6px; 
+  font-size:22px
+}
+.config-desc{
+  margin:0 0 12px; 
+  color:var(--muted)
+}
+.config-form{
+  display:flex; 
+  flex-direction:column; 
+  gap:12px
+}
+.config-field{
+  display:flex; 
+  flex-direction:column
+}
+.config-label{
+  margin-bottom:8px; 
+  font-size:13px
+}
+.config-textarea{
+  padding:10px 12px; 
+  border-radius:8px; 
+  border:1px solid #e6e9ef; 
+  font-size:14px; 
+  outline:none; 
+  resize:vertical
+}
+.config-actions{
+  display:flex; 
+  gap:10px; 
+  margin-top:6px
+}
+.btn{
+  padding:10px 14px;
+  border-radius:8px;
+  border:1px solid #dfe7ff;
+  background:transparent; 
+  cursor:pointer
+}
+.btn.primary{
+  background:var(--accent); 
+  color:#fff; border:none
+}
+.config-error{
+  color:var(--danger); 
+  font-size:13px
+}
+.config-meta{
+  font-size:13px;
+  color:var(--muted); 
+  margin-top:8px
+}

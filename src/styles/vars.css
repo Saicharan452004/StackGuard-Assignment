@@ -1,0 +1,35 @@
+:root {
+  /* Colors */
+  --bg: #FFFFFF;
+  --surface: #FFFFFF;
+  --input-bg: #F4F4F5;
+  --border: #E5E7EB;
+  --accent: #5B21B6;
+  --accent-hover: #4C1D95;
+  --danger: #EF4444;
+  --text: #111111;
+  --muted: #6B7280;
+
+  /* Typography */
+  --font-family: 'Poppins', 'Inter', sans-serif;
+  --font-size-base: 14px;
+  --heading-size: 24px;
+
+  /* Radius & Shadows */
+  --radius: 10px;
+  --shadow: 0px 4px 8px rgba(0, 0, 0, 0.05);
+
+  /* Buttons */
+  --button-height: 48px;
+}
+
+/* Global reset */
+* { box-sizing: border-box; }
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-family);
+  font-size: var(--font-size-base);
+}
